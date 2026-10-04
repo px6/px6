@@ -199,4 +199,4 @@ I publish writing around systems, automation, design, and human-computer interac
 
 ## Elsewhere
 
-[Website](https://pax.red) · [Spotify](https://open.spotify.com/artist/2iT4bKWaWOHXGR3UkIn3rO) · [VRSM Labs](https://vrsm.cc) · [Instagram](https://instagram.com/pax.red) · [X](https://x.com/paxredx) · [LinkedIn](https://linkedin.com/in/paxred)
+[Website](https://pax.red) · [VRSM Labs](https://vrsm.cc) · [Instagram](https://instagram.com/pax.red) · [X](https://x.com/paxredx) · [LinkedIn](https://linkedin.com/in/paxred) · [Spotify](https://open.spotify.com/artist/2iT4bKWaWOHXGR3UkIn3rO)
