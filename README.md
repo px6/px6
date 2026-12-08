@@ -137,21 +137,15 @@ More projects and experiments: [pax.red/work](https://pax.red/work).
 
 ## Technology
 
-![TypeScript](assets/badges/typescript.svg)
-![JavaScript](assets/badges/javascript.svg)
-![Python](assets/badges/python.svg)
-![React](assets/badges/react.svg)
-![Next.js](assets/badges/next-js.svg)
-![Node.js](assets/badges/node-js.svg)
-![Electron](assets/badges/electron.svg)
-![Tauri](assets/badges/tauri.svg)
-![SQLite](assets/badges/sqlite.svg)
-![Supabase](assets/badges/supabase.svg)
-![Cloudflare](assets/badges/cloudflare.svg)
-![Git](assets/badges/git.svg)
-![p5.js](assets/badges/p5-js.svg)
-![MCP](assets/badges/mcp.svg)
-![Web Audio](assets/badges/web-audio.svg)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 ## Outside the code editor
 
