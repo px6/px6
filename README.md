@@ -4,6 +4,10 @@ I keep starting projects. Some of them even get released.
 
 Most of what I make starts from something I need for my own workflow, for an ongoing project, or for work at [VRSM Labs](https://vrsm.cc), the independent studio I founded.
 
+## Development activity
+
+[![Development activity](https://pax.red/api/github/contributions.svg?style=terminal&theme=light&accent=%23d6102c&period=year)](https://github.com/px6)
+
 ## Some things that made it out
 
 <table>
@@ -133,21 +137,21 @@ More projects and experiments: [pax.red/work](https://pax.red/work).
 
 ## Technology
 
-![TypeScript](https://img.shields.io/badge/TypeScript-1F1F1F?style=flat&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-1F1F1F?style=flat&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-1F1F1F?style=flat&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-1F1F1F?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-1F1F1F?style=flat&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-1F1F1F?style=flat&logo=node.js&logoColor=5FA04E)
-![Electron](https://img.shields.io/badge/Electron-1F1F1F?style=flat&logo=electron&logoColor=9FEAF9)
-![Tauri](https://img.shields.io/badge/Tauri-1F1F1F?style=flat&logo=tauri&logoColor=24C8DB)
-![SQLite](https://img.shields.io/badge/SQLite-1F1F1F?style=flat&logo=sqlite&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-1F1F1F?style=flat&logo=supabase&logoColor=3ECF8E)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-1F1F1F?style=flat&logo=cloudflare&logoColor=F38020)
-![Git](https://img.shields.io/badge/Git-1F1F1F?style=flat&logo=git&logoColor=F05032)
-![p5.js](https://img.shields.io/badge/p5.js-1F1F1F?style=flat&logo=p5dotjs&logoColor=ED225D)
-![MCP](https://img.shields.io/badge/MCP-1F1F1F?style=flat)
-![Web Audio](https://img.shields.io/badge/Web_Audio-1F1F1F?style=flat)
+![TypeScript](assets/badges/typescript.svg)
+![JavaScript](assets/badges/javascript.svg)
+![Python](assets/badges/python.svg)
+![React](assets/badges/react.svg)
+![Next.js](assets/badges/next-js.svg)
+![Node.js](assets/badges/node-js.svg)
+![Electron](assets/badges/electron.svg)
+![Tauri](assets/badges/tauri.svg)
+![SQLite](assets/badges/sqlite.svg)
+![Supabase](assets/badges/supabase.svg)
+![Cloudflare](assets/badges/cloudflare.svg)
+![Git](assets/badges/git.svg)
+![p5.js](assets/badges/p5-js.svg)
+![MCP](assets/badges/mcp.svg)
+![Web Audio](assets/badges/web-audio.svg)
 
 ## Outside the code editor
 
